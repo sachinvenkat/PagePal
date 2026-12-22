@@ -3,6 +3,5 @@ djangorestframework>=3.16,<4
 django-cors-headers>=4.7,<5
 pypdf>=6.3,<7
 beautifulsoup4>=4.13,<5
-requests>=2.32,<3
 pytest>=8.4,<9
 pytest-django>=4.11,<5
